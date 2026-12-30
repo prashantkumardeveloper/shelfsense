@@ -6,6 +6,7 @@
 
 **Smarter Inventory. Better Decisions. Higher Profits.**
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://shelfsense-weld.vercel.app)
 [![Next.js](https://img.shields.io/badge/Next.js-16.5-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
@@ -21,7 +22,18 @@
 
 ---
 
+## Live Demo
+
+🚀 **Live Application:** [Open ShelfSense](https://shelfsense-weld.vercel.app) (`https://shelfsense-weld.vercel.app`)
+
+- **Deployment Status:** Deployed on Vercel Production (`main` branch)
+- **How to Access:** Open [https://shelfsense-weld.vercel.app](https://shelfsense-weld.vercel.app) to explore the marketing homepage, or navigate to `/login` / `/signup` to access the protected retail dashboard (requires `MONGODB_URI` configured in Vercel environment variables for persistent database features).
+
+---
+
 ## Navigation
+
+- [Live Demo](#live-demo)
 
 - [Project Description](#project-description)
 - [Problem Statement & Solution](#problem-statement--solution)
