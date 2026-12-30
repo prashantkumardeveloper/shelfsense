@@ -26,8 +26,8 @@
 
 🚀 **Live Application:** [Open ShelfSense](https://shelfsense-weld.vercel.app) (`https://shelfsense-weld.vercel.app`)
 
-- **Deployment Status:** Deployed on Vercel Production (`main` branch)
-- **How to Access:** Open [https://shelfsense-weld.vercel.app](https://shelfsense-weld.vercel.app) to explore the marketing homepage, or navigate to `/login` / `/signup` to access the protected retail dashboard (requires `MONGODB_URI` configured in Vercel environment variables for persistent database features).
+- **Deployment Status:** Live on Vercel Production (`main` branch) with MongoDB Atlas connected
+- **How to Access:** Open [https://shelfsense-weld.vercel.app](https://shelfsense-weld.vercel.app) to explore the marketing homepage, or navigate to `/login` and click **Sign In as Demo Admin** (or create a new account at `/signup`) to access the full database-backed retail dashboard.
 
 ---
 
